@@ -8,7 +8,7 @@
 
 I'm a Computer Science student at COMSATS University Islamabad, focused on software development, artificial intelligence and machine learning. I learn by building: my projects so far span Python applications, Java object-oriented design, C++ data structures, database systems and web development.
 
-Currently working on [**cyber-vault-code-breaker-assembly-language-project**](https://github.com/uzairnasir0412/cyber-vault-code-breaker-assembly-language-project) — Cyber Vault - Code Breaker Game | 32-bit x86 Assembly Language (MASM & Irvine32) Project
+Currently working on **Credit Card Fraud Detection System** using Machine Learning Algorithms.
 
 ## Featured Projects
 
