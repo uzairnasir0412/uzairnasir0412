@@ -8,8 +8,6 @@
 
 I'm a Computer Science student at COMSATS University Islamabad, focused on software development, artificial intelligence and machine learning. I learn by building: my projects so far span Python applications, Java object-oriented design, C++ data structures, database systems and web development.
 
-Currently working on [**car-price-prediction-ml**](https://github.com/uzairnasir0412/car-price-prediction-ml)
-
 ## Featured Projects
 
 <div align="center">
