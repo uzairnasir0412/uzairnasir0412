@@ -8,20 +8,20 @@
 
 I'm a Computer Science student at COMSATS University Islamabad, focused on software development, artificial intelligence and machine learning. I learn by building: my projects so far span Python applications, Java object-oriented design, C++ data structures, database systems and web development.
 
-Currently working on **Credit Card Fraud Detection System** using Machine Learning Algorithms.
+Currently working on [**confman**](https://github.com/uzairnasir0412/confman) — Pure-Bash Infrastructure as Code & configuration management tool for Linux (users, packages, environment variables, files, systemd services) with idempotent apply, drift detection (text/JSON/HTML), and cron scheduling.
 
 ## Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/uzairnasir0412/cyber-vault-code-breaker-assembly-language-project"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-1.svg?v=7ad7a4c6" alt="cyber-vault-code-breaker-assembly-language-project" width="48%"/></a>
-<a href="https://github.com/uzairnasir0412/autovalue-ml-car-price-predictor"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-2.svg?v=f80588ca" alt="autovalue-ml-car-price-predictor" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/confman"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-1.svg?v=4ac00dff" alt="confman" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/neural-pathfinder-ai-algorithms"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-2.svg?v=07013a9d" alt="neural-pathfinder-ai-algorithms" width="48%"/></a>
 <br/>
-<a href="https://github.com/uzairnasir0412/nexusplay-game-store-platform"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-3.svg?v=56c05eb6" alt="nexusplay-game-store-platform" width="48%"/></a>
-<a href="https://github.com/uzairnasir0412/tactix-ai-heuristic-game-agent"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-4.svg?v=b98e7862" alt="tactix-ai-heuristic-game-agent" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/streamvault-dsa-video-engine-cpp"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-3.svg?v=54cdd941" alt="streamvault-dsa-video-engine-cpp" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/nexusplay-game-store-platform"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-4.svg?v=2d136368" alt="nexusplay-game-store-platform" width="48%"/></a>
 <br/>
-<a href="https://github.com/uzairnasir0412/neural-pathfinder-ai-algorithms"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-5.svg?v=34c97cb7" alt="neural-pathfinder-ai-algorithms" width="48%"/></a>
-<a href="https://github.com/uzairnasir0412/aidpulse-disaster-relief-system"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-6.svg?v=fd406008" alt="aidpulse-disaster-relief-system" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/Wells-Fargo"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-5.svg?v=2047fdaf" alt="Wells-Fargo" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/libraflow-library-system-python"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-6.svg?v=cce295c6" alt="libraflow-library-system-python" width="48%"/></a>
 
 </div>
 
@@ -44,9 +44,9 @@ Currently working on **Credit Card Fraud Detection System** using Machine Learni
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/stats.svg?v=34f7010b" alt="GitHub statistics" width="100%"/>
+<img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/stats.svg?v=e06d5c1d" alt="GitHub statistics" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/languages.svg?v=17947fe4" alt="Most used languages" width="100%"/>
+<img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/languages.svg?v=c3e0fbbf" alt="Most used languages" width="100%"/>
 
 </div>
 

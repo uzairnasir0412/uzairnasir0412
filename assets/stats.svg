@@ -3,7 +3,7 @@
 <rect x="1" y="1" width="838" height="148" rx="18" fill="#2B3544" stroke="#475569" stroke-width="2"/>
 <rect x="40" y="30" width="175" height="90" rx="14" fill="#364152" stroke="#526074"/>
 <rect x="56" y="30" width="40" height="3" rx="1.5" fill="url(#accent)"/>
-<text x="127" y="80" fill="#7DD3FC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">12</text>
+<text x="127" y="80" fill="#7DD3FC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">13</text>
 <text x="127" y="104" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="1" text-anchor="middle">REPOSITORIES</text>
 <rect x="235" y="30" width="175" height="90" rx="14" fill="#364152" stroke="#526074"/>
 <rect x="251" y="30" width="40" height="3" rx="1.5" fill="url(#accent)"/>
@@ -15,6 +15,6 @@
 <text x="517" y="104" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="1" text-anchor="middle">FOLLOWERS</text>
 <rect x="625" y="30" width="175" height="90" rx="14" fill="#364152" stroke="#526074"/>
 <rect x="641" y="30" width="40" height="3" rx="1.5" fill="url(#accent)"/>
-<text x="712" y="80" fill="#7DD3FC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">9</text>
+<text x="712" y="80" fill="#7DD3FC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">10</text>
 <text x="712" y="104" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" letter-spacing="1" text-anchor="middle">LANGUAGES</text>
 </svg>

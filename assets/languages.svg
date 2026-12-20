@@ -4,37 +4,37 @@
 <rect x="40" y="28" width="4" height="22" rx="2" fill="url(#accent)"/>
 <text x="54" y="46" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700">Most Used Languages</text>
 <g clip-path="url(#bar)"><rect x="40" y="78" width="760" height="14" fill="#3B475A"/>
-<rect x="40.00" y="78" width="402.85" height="14" fill="#DA5B0B"/>
-<rect x="442.35" y="78" width="175.30" height="14" fill="#F7DF1E"/>
-<rect x="617.15" y="78" width="85.58" height="14" fill="#3776AB"/>
-<rect x="702.23" y="78" width="66.10" height="14" fill="#F89820"/>
-<rect x="767.83" y="78" width="12.90" height="14" fill="#1572B6"/>
-<rect x="780.23" y="78" width="12.35" height="14" fill="#00599C"/>
-<rect x="792.08" y="78" width="6.64" height="14" fill="#FBBF24"/>
-<rect x="798.23" y="78" width="2.27" height="14" fill="#64748B"/>
+<rect x="40.00" y="78" width="464.13" height="14" fill="#DA5B0B"/>
+<rect x="503.63" y="78" width="98.04" height="14" fill="#89E051"/>
+<rect x="601.17" y="78" width="97.68" height="14" fill="#F7DF1E"/>
+<rect x="698.34" y="78" width="47.80" height="14" fill="#3776AB"/>
+<rect x="745.64" y="78" width="36.97" height="14" fill="#F89820"/>
+<rect x="782.11" y="78" width="7.39" height="14" fill="#1572B6"/>
+<rect x="789.01" y="78" width="7.09" height="14" fill="#00599C"/>
+<rect x="795.60" y="78" width="4.90" height="14" fill="#64748B"/>
 </g>
 <circle cx="46" cy="123" r="6" fill="#DA5B0B"/>
 <text x="62" y="128" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Jupyter Notebook</text>
-<text x="380" y="128" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">52.9%</text>
-<circle cx="436" cy="123" r="6" fill="#F7DF1E"/>
-<text x="452" y="128" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">JavaScript</text>
-<text x="770" y="128" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">23.0%</text>
-<circle cx="46" cy="151" r="6" fill="#3776AB"/>
-<text x="62" y="156" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Python</text>
-<text x="380" y="156" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">11.2%</text>
-<circle cx="436" cy="151" r="6" fill="#F89820"/>
-<text x="452" y="156" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Java</text>
-<text x="770" y="156" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">8.6%</text>
-<circle cx="46" cy="179" r="6" fill="#1572B6"/>
-<text x="62" y="184" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">CSS</text>
-<text x="380" y="184" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">1.6%</text>
-<circle cx="436" cy="179" r="6" fill="#00599C"/>
-<text x="452" y="184" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">C++</text>
-<text x="770" y="184" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">1.6%</text>
-<circle cx="46" cy="207" r="6" fill="#FBBF24"/>
-<text x="62" y="212" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Assembly</text>
-<text x="380" y="212" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">0.8%</text>
+<text x="380" y="128" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">61.0%</text>
+<circle cx="436" cy="123" r="6" fill="#89E051"/>
+<text x="452" y="128" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Shell</text>
+<text x="770" y="128" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">12.8%</text>
+<circle cx="46" cy="151" r="6" fill="#F7DF1E"/>
+<text x="62" y="156" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">JavaScript</text>
+<text x="380" y="156" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">12.8%</text>
+<circle cx="436" cy="151" r="6" fill="#3776AB"/>
+<text x="452" y="156" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Python</text>
+<text x="770" y="156" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">6.2%</text>
+<circle cx="46" cy="179" r="6" fill="#F89820"/>
+<text x="62" y="184" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Java</text>
+<text x="380" y="184" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">4.8%</text>
+<circle cx="436" cy="179" r="6" fill="#1572B6"/>
+<text x="452" y="184" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">CSS</text>
+<text x="770" y="184" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">0.9%</text>
+<circle cx="46" cy="207" r="6" fill="#00599C"/>
+<text x="62" y="212" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">C++</text>
+<text x="380" y="212" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">0.9%</text>
 <circle cx="436" cy="207" r="6" fill="#64748B"/>
 <text x="452" y="212" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15">Other</text>
-<text x="770" y="212" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">0.2%</text>
+<text x="770" y="212" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15" text-anchor="end">0.6%</text>
 </svg>
