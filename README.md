@@ -8,20 +8,20 @@
 
 I'm a Computer Science student at COMSATS University Islamabad, focused on software development, artificial intelligence and machine learning. I learn by building: my projects so far span Python applications, Java object-oriented design, C++ data structures, database systems and web development.
 
-Currently working on [**confman**](https://github.com/uzairnasir0412/confman) â€” Pure-Bash Infrastructure as Code & configuration management tool for Linux (users, packages, environment variables, files, systemd services) with idempotent apply, drift detection (text/JSON/HTML), and cron scheduling.
+Currently working on [**autovalue-ml-car-price-predictor**](https://github.com/uzairnasir0412/autovalue-ml-car-price-predictor) â€” End-to-end Machine Learning system for predicting used car prices using regression models and feature engineering.
 
 ## Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/uzairnasir0412/confman"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-1.svg?v=4ac00dff" alt="confman" width="48%"/></a>
-<a href="https://github.com/uzairnasir0412/neural-pathfinder-ai-algorithms"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-2.svg?v=07013a9d" alt="neural-pathfinder-ai-algorithms" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/autovalue-ml-car-price-predictor"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-1.svg?v=3fb8d7c8" alt="autovalue-ml-car-price-predictor" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/confman"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-2.svg?v=4ac00dff" alt="confman" width="48%"/></a>
 <br/>
-<a href="https://github.com/uzairnasir0412/streamvault-dsa-video-engine-cpp"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-3.svg?v=54cdd941" alt="streamvault-dsa-video-engine-cpp" width="48%"/></a>
-<a href="https://github.com/uzairnasir0412/nexusplay-game-store-platform"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-4.svg?v=2d136368" alt="nexusplay-game-store-platform" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/neural-pathfinder-ai-algorithms"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-3.svg?v=07013a9d" alt="neural-pathfinder-ai-algorithms" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/streamvault-dsa-video-engine-cpp"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-4.svg?v=54cdd941" alt="streamvault-dsa-video-engine-cpp" width="48%"/></a>
 <br/>
-<a href="https://github.com/uzairnasir0412/Wells-Fargo"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-5.svg?v=2047fdaf" alt="Wells-Fargo" width="48%"/></a>
-<a href="https://github.com/uzairnasir0412/libraflow-library-system-python"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-6.svg?v=cce295c6" alt="libraflow-library-system-python" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/nexusplay-game-store-platform"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-5.svg?v=2d136368" alt="nexusplay-game-store-platform" width="48%"/></a>
+<a href="https://github.com/uzairnasir0412/Wells-Fargo"><img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/project-6.svg?v=2047fdaf" alt="Wells-Fargo" width="48%"/></a>
 
 </div>
 
@@ -46,7 +46,7 @@ Currently working on [**confman**](https://github.com/uzairnasir0412/confman) â€
 
 <img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/stats.svg?v=e06d5c1d" alt="GitHub statistics" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/languages.svg?v=c3e0fbbf" alt="Most used languages" width="100%"/>
+<img src="https://raw.githubusercontent.com/uzairnasir0412/uzairnasir0412/main/assets/languages.svg?v=62633d84" alt="Most used languages" width="100%"/>
 
 </div>
 
@@ -66,7 +66,7 @@ Currently working on [**confman**](https://github.com/uzairnasir0412/confman) â€
 
 ## Recent Activity
 
-No recent public activity.
+- Pushed to [uzairnasir0412/nexusplay-game-store-platform](https://github.com/uzairnasir0412/nexusplay-game-store-platform) Â· `20 Dec 2026`
 
 ## Contact
 

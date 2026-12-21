@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" role="img" aria-label="streamvault-dsa-video-engine-cpp">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" role="img" aria-label="neural-pathfinder-ai-algorithms">
 <defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0EA5E9"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient></defs>
 <rect x="6" y="6" width="408" height="148" rx="14" fill="#2B3544" stroke="#475569" stroke-width="2"/>
 <rect x="26" y="6" width="48" height="3" rx="1.5" fill="url(#accent)"/>
-<text x="26" y="44" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700">streamvault-dsa-video-engine-…</text>
-<text x="26" y="72" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">C++ video management engine built with custom Data</text>
-<text x="26" y="92" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Structures and Algorithms for efficient indexing…</text>
-<circle cx="31" cy="127" r="5" fill="#00599C"/>
-<text x="43" y="132" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">C++</text>
+<text x="26" y="44" fill="#F8FAFC" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700">neural-pathfinder-ai-algorith…</text>
+<text x="26" y="72" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Python implementations of core Artificial</text>
+<text x="26" y="92" fill="#CBD5E1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13">Intelligence search, pathfinding, and problem-…</text>
+<circle cx="31" cy="127" r="5" fill="#3776AB"/>
+<text x="43" y="132" fill="#E4E4E7" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12">Python</text>
 <text x="394" y="132" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" text-anchor="end">Updated 20 Dec 2026</text>
 </svg>
